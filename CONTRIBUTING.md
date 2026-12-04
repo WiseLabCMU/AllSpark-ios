@@ -26,6 +26,8 @@ Any new computer vision pipelines must respect user privacy. We utilize Vision f
 
 **All dependencies must use exact, pegged versions** (no `^`, `~`, or `*` ranges). This prevents version drift across environments and ensures reproducible builds for security.
 
+**Dependency rollups.** Title a PR that updates dependencies the software ships with, such as a monthly rollup, `fix(deps): ...` (for example `fix(deps): roll up the December dependency updates`), and give its commit the same subject. release-please leaves `chore` and `build` commits out of the changelog and opens no release PR for them, so a `chore(deps):` rollup never gets released. Keep `chore(deps):` for updates that ship nothing, such as development, test or CI tooling.
+
 All GitHub Action references in `.github/workflows/` **must** be pinned to the exact commit SHA of the official release tag, with a version comment (e.g., `uses: googleapis/release-please-action@45996ed1f6d02564a971a2fa1b5860e934307cf7 # v5.0.0`). This ensures supply-chain integrity and enables Dependabot to generate human-readable SemVer PR titles.
 
 ### 5. Magic Numbers & Constants

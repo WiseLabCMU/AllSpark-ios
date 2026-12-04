@@ -41,10 +41,10 @@ Ensure all features and fixes for this release are merged into `main` using [Con
 ```
 feat: add new video streaming option
 fix: correct reconnection logic on network drop
-chore: update dependencies
+fix(deps): roll up the December dependency updates
 ```
 
-> **Note:** Only `feat:` and `fix:` commits generate changelog entries. `chore:`, `docs:`, `ci:` etc. are excluded from the changelog.
+> **Note:** Only `feat:` and `fix:` commits generate changelog entries. `chore:`, `docs:`, `ci:` etc. are excluded from the changelog and do not start a release on their own, which is why dependency updates use `fix(deps):` (see [CONTRIBUTING.md](CONTRIBUTING.md)).
 
 ### 2. Merge the release-please PR
 
